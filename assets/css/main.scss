@@ -34,7 +34,22 @@ html[data-theme="dark"] {
   --global-hover-color: #79B8D4;
 }
 
-/* Social icon size */
+/* Social icons */
 .social .contact-icons {
-  font-size: 1.6rem;
+  font-size: 1.4rem !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.social .contact-icons a i,
+.social .contact-icons a i::before {
+  font-size: 1.4rem !important;
+  color: var(--global-theme-color);
+}
+
+.social .contact-icons a:hover i::before {
+  opacity: 0.7;
 }
