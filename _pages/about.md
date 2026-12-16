@@ -6,7 +6,7 @@ subtitle: Postdoctoral Research Scientist | Princeton University & NOAA GFDL
 
 profile:
   align: right
-  image:
+  image: xianglin.jpg
   image_circular: false
   more_info:
 
