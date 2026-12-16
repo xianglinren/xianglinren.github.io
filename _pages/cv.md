@@ -84,7 +84,7 @@ nav_order: 3
 <h2>Education</h2>
 
 <div class="cv-entry">
-  <div class="cv-date">2025</div>
+  <div class="cv-date">2020 - 2025</div>
   <div>
     <div class="cv-position">Ph.D. in Earth and Planetary Sciences</div>
     <div class="cv-institution">University of California, Riverside</div>
@@ -93,7 +93,7 @@ nav_order: 3
 </div>
 
 <div class="cv-entry">
-  <div class="cv-date"></div>
+  <div class="cv-date">2016 - 2020</div>
   <div>
     <div class="cv-position">Marine Science</div>
     <div class="cv-institution">Ocean University of China</div>
