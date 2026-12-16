@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: description: Journal articles and book chapters.
+description: Journal articles and book chapters.
 nav: true
 nav_order: 2
 ---
