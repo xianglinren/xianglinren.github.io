@@ -253,6 +253,24 @@ exclude:
   - gems/
   - migrations/
   - vendor
+
+  - _posts/
+  - _books/
+  - _news/
+  - _projects/
+  - _teachings/
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/news.md
+  - _pages/plugins.md
+  - _pages/dropdown.md
+  - _pages/profiles.md
+  - _pages/projects.md
+  - _pages/repositories.md
+  - _pages/teaching.md
+  - assets/pdf/example_pdf.pdf
+
+
 keep_files:
   - CNAME
   - .nojekyll
@@ -714,18 +732,4 @@ jsonresume:
   - interests
   - references
 
-    - _posts/
-  - _books/
-  - _news/
-  - _projects/
-  - _teachings/
-  - _pages/blog.md
-  - _pages/books.md
-  - _pages/news.md
-  - _pages/plugins.md
-  - _pages/dropdown.md
-  - _pages/profiles.md
-  - _pages/projects.md
-  - _pages/repositories.md
-  - _pages/teaching.md
-  - assets/pdf/example_pdf.pdf
+  
