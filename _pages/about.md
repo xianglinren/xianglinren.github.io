@@ -34,7 +34,6 @@ I received my Ph.D. in Earth and Planetary Sciences from the University of Calif
 
 - Ocean circulation and mesoscale dynamics
 - Climate variability and predictability
-- El Niño–Southern Oscillation (ENSO)
 - Marine heatwaves and ocean extremes
 - Ocean–atmosphere interactions
 - Atlantic meridional overturning circulation (AMOC)
