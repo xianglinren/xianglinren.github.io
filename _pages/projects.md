@@ -3,7 +3,7 @@ layout: page
 title: Research
 permalink: /research/
 description: Ocean dynamics, climate variability, and predictability.
-nav: true
+nav: false
 nav_order: 1
 ---
 
