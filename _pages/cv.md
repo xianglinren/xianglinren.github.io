@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /cv/
-title: Curriculum Vitae
+title: CV
 nav: true
 nav_order: 3
 ---
@@ -116,6 +116,7 @@ nav_order: 3
     <em>Communications Earth &amp; Environment</em><br>
     <em>Geophysical Research Letters</em><br>
     <em>Advances in Atmospheric Sciences</em>
+    <em>...</em>
   </div>
 </div>
 
@@ -130,7 +131,7 @@ nav_order: 3
 </div>
 
 <div class="cv-entry">
-  <div class="cv-date">2023</div>
+  <div class="cv-date">2023 - 2024</div>
   <div>
     <div class="cv-position">Undergraduate Research Mentor</div>
     <div class="cv-institution">CNAS RISE Program, UC Riverside</div>
