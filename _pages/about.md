@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Postdoctoral Research Scientist | Princeton University & NOAA GFDL
+subtitle: Postdoctoral Research Associate | Princeton University & NOAA GFDL
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a physical oceanographer, currently working as a Postdoctoral Research Scientist at Princeton University, in collaboration with NOAA's Geophysical Fluid Dynamics Laboratory (GFDL).
+I am a physical oceanographer, currently working as a Postdoctoral Research Associate at Princeton University, in collaboration with NOAA's Geophysical Fluid Dynamics Laboratory (GFDL).
 
 My research focuses on understanding the dynamical mechanisms governing ocean circulation, air–sea interactions, and climate variability and predictability in a changing climate. I use observations, climate model simulations, and process-oriented diagnostics to investigate the ocean's role in the climate system.
 
