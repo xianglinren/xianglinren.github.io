@@ -66,7 +66,7 @@ nav_order: 3
 <div class="cv-entry">
   <div class="cv-date">2026 – Present</div>
   <div>
-    <div class="cv-position">Postdoctoral Research Scientist</div>
+    <div class="cv-position">Postdoctoral Research Associate</div>
     <div class="cv-institution">Princeton University / NOAA GFDL</div>
     <div class="cv-detail">Princeton, New Jersey, USA</div>
   </div>
